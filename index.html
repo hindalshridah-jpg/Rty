@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#123b32">
+<title>مبادرة يا مال العز | المتوسطة والثانوية الثالثة</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800;900&display=swap');
+:root{--green:#123b32;--green2:#1d5b49;--gold:#d8b56d;--cream:#fbf7ed;--ink:#18342d}
+*{box-sizing:border-box}body{margin:0;font-family:'Tajawal',Arial,sans-serif;background:var(--cream);color:var(--ink)}
+.hero{min-height:90vh;color:#fff;position:relative;overflow:hidden;background:radial-gradient(circle at 12% 18%,#386e56 0,transparent 32%),linear-gradient(135deg,#0c2925,#174b3d 65%,#0b2824);display:flex;align-items:center;justify-content:center;padding:34px 18px}
+.hero:before,.hero:after{content:"";position:absolute;border:1px solid #d8b56d55;border-radius:50%;width:420px;height:420px;right:-220px;top:-190px}.hero:after{width:560px;height:560px;left:-300px;right:auto;top:auto;bottom:-330px}
+.hero-inner{width:min(900px,100%);text-align:center;position:relative;z-index:1}
+.mark{display:inline-grid;place-items:center;width:78px;height:78px;border:1px solid var(--gold);border-radius:50%;font-size:34px;color:var(--gold);margin-bottom:18px}
+.kicker{color:#e6cf9e;font-weight:700;letter-spacing:1px}
+h1{font-size:clamp(2.7rem,8vw,5.3rem);margin:12px 0;color:#f7e7c3;font-weight:900;text-shadow:0 5px 22px #0005}
+.subtitle{font-size:clamp(1rem,3vw,1.35rem);line-height:1.9;color:#f5f0e5}
+.hero-line{height:2px;width:100px;background:var(--gold);margin:24px auto}
+.panel{background:#fff;border:1px solid #eadfc9;border-radius:22px;padding:25px;box-shadow:0 16px 45px #091f171a;text-align:right;color:var(--ink);max-width:540px;margin:30px auto 0}
+.panel h2{margin:0 0 16px;color:var(--green);font-size:1.45rem}
+label{display:block;font-weight:700;margin:13px 0 7px}
+input,select{width:100%;padding:13px 14px;border:1px solid #d9d1c1;border-radius:12px;background:#fff;font:inherit;color:var(--ink)}
+button{border:0;border-radius:12px;padding:13px 20px;font:inherit;font-weight:800;cursor:pointer;transition:.2s}
+button:hover{transform:translateY(-2px)}
+.primary{background:var(--gold);color:#19382f;width:100%;margin-top:18px}
+.secondary{background:#e9efe9;color:var(--green)}
+main{max-width:1000px;margin:auto;padding:55px 18px}
+.info-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin:24px 0}
+.info{background:#fff;border:1px solid #eadfc9;border-radius:16px;padding:18px;text-align:center}
+.info small{display:block;color:#7c806f;margin-bottom:7px}.info strong{color:var(--green);font-size:1.1rem}
+.section-title{text-align:center;color:var(--green);font-size:2rem;margin:0 0 8px}
+.lead{text-align:center;color:#68746b;line-height:1.8;margin:0 auto 28px;max-width:650px}
+.journey{background:#fff;border:1px solid #eadfc9;border-radius:24px;padding:clamp(20px,5vw,42px);box-shadow:0 12px 35px #091f1710}
+.progress{height:9px;background:#edf0e9;border-radius:20px;overflow:hidden;margin:18px 0 25px}.bar{height:100%;width:12.5%;background:linear-gradient(90deg,var(--gold),#a9843f);transition:width .3s}
+.step-count{color:#a17d3e;font-weight:800}.step h3{font-size:1.8rem;color:var(--green);margin:10px 0}.step p{font-size:1.1rem;line-height:2;color:#48584f}
+.prompt{background:#f8f4e9;border-right:4px solid var(--gold);padding:16px;border-radius:10px;line-height:1.9}
+.actions{display:flex;gap:10px;justify-content:space-between;margin-top:25px}.actions button{min-width:110px}
+footer{background:#102e28;color:#e8e2d3;text-align:center;padding:28px 15px;line-height:2}
+#visitorList{margin-top:20px;background:#f7f5ee;border-radius:14px;padding:15px;display:none}
+#visitorList ul{padding-right:20px;margin-bottom:0}
+.hidden{display:none!important}
+@media(max-width:600px){.info-grid{grid-template-columns:1fr}.panel{padding:19px}.hero{min-height:unset;padding:45px 15px}.actions button{min-width:0;flex:1}}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="mark">✦</div>
+  <div class="kicker">رحلة فخر ووفاء · نشاط مدرسي تفاعلي</div>
+  <h1>يا مال العز</h1>
+  <div class="hero-line"></div>
+  <div class="subtitle">كلمات وفاء واعتزاز، ومحطات تفاعلية نعبّر فيها عن تقديرنا<br>لمن يخدمون الوطن ويحافظون على أمنه.</div>
+  <section class="panel" id="entry">
+   <h2>✦ الدخول إلى المبادرة</h2>
+   <label for="visitorName">الاسم</label><input id="visitorName" placeholder="اكتبي اسمك" maxlength="45">
+   <label for="visitorRole">الصفة</label>
+   <select id="visitorRole"><option value="">اختاري الصفة</option><option>طالبة</option><option>معلمة</option><option>إدارية</option><option>ولية أمر</option><option>زائرة</option></select>
+   <button class="primary" onclick="enterJourney()">دخول المبادرة ←</button>
+   <p id="entryError" style="color:#a33;margin-bottom:0" aria-live="polite"></p>
+  </section>
+ </div>
+</header>
+<main id="content" class="hidden">
+ <h2 class="section-title">أهلًا بكِ في رحلة الفخر والوفاء</h2>
+ <p class="lead">ثماني محطات قصيرة؛ نتأمل ونتعلم ونعبر عن امتناننا، ثم نصل إلى رسالة ختامية من القلب.</p>
+ <div class="info-grid">
+  <div class="info"><small>المدرسة</small><strong>المتوسطة والثانوية الثالثة</strong></div>
+  <div class="info"><small>رائدة النشاط</small><strong>ليلى النجمي</strong></div>
+  <div class="info"><small>مساعدة النشاط</small><strong>هند الشريدة</strong></div>
+  <div class="info"><small>عدد المحطات</small><strong>٨ محطات تفاعلية</strong></div>
+ </div>
+ <section class="journey">
+  <div class="step-count" id="stepCount">المحطة ١ من ٨</div>
+  <div class="progress"><div class="bar" id="bar"></div></div>
+  <div class="step" id="stepContent"></div>
+  <div class="actions"><button class="secondary" id="prev" onclick="move(-1)" disabled>→ السابقة</button><button class="primary" style="width:auto;margin:0" id="next" onclick="move(1)">التالية ←</button></div>
+  <div id="visitorList"><strong>سجل زائرات المبادرة على هذا الجهاز</strong><ul id="visitors"></ul></div>
+ </section>
+</main>
+<footer>
+ <strong>مبادرة يا مال العز</strong><br>
+ المتوسطة والثانوية الثالثة<br>
+ رائدة النشاط: ليلى النجمي · مساعدة النشاط: هند الشريدة<br>
+ <span style="color:#d8b56d">خطوة صغيرة منكِ، ووفاء كبير للوطن ✦</span>
+</footer>
+<script>
+const stages=[
+ {title:"البداية | وطن العز",body:"الوطن حكاية انتماء ومسؤولية، وأمنه نعمة تستحق الشكر والعمل. نبدأ رحلتنا بتجديد الاعتزاز بوطننا المملكة العربية السعودية.",q:"ما الشعور الذي يعبّر عن انتمائك لوطنك؟",hint:"فكّري في معنى الانتماء والاعتزاز."},
+ {title:"جنودنا درع الوطن",body:"يقوم رجال ونساء الوطن المخلصون بمهام عظيمة لحماية المجتمع وخدمة الناس. نستذكر جهودهم بكل احترام وتقدير.",q:"اذكري قيمة نحتاجها لنكون عونًا لوطننا.",hint:"مثل المسؤولية أو التعاون أو الإخلاص."},
+ {title:"قيم نعتز بها",body:"من القيم التي تقوّي مجتمعنا: الشجاعة، والانضباط، والتعاون، والرحمة، واحترام الآخرين. تظهر هذه القيم في مواقفنا اليومية.",q:"اختاري قيمة واذكري كيف تطبقينها في المدرسة.",hint:"اكتبي مثالًا بسيطًا من يومك الدراسي."},
+ {title:"رسالة امتنان",body:"كلمة الشكر الصادقة تترك أثرًا جميلًا. نستطيع التعبير عن امتناننا بالدعاء والكلمة الطيبة والالتزام بتعليمات السلامة.",q:"اكتبي عبارة شكر قصيرة لمن يخدم وطننا.",hint:"ابدئي بعبارة: شكرًا لكم لأنكم..."},
+ {title:"وعي ومسؤولية",body:"المواطنة مسؤولية؛ نحافظ على الممتلكات العامة، ونلتزم بالأنظمة، ونتحقق من الأخبار قبل نشرها، ونساهم في نشر الإيجابية.",q:"ما التصرف المسؤول عند وصول خبر غير موثوق؟",hint:"تحققي من مصدر رسمي قبل إعادة نشره."},
+ {title:"موقف يترك أثرًا",body:"قد يكون الأثر الكبير في عمل صغير: مساعدة الآخرين، احترام النظام، المحافظة على البيئة، أو نشر كلمة طيبة.",q:"ما عمل إيجابي تستطيعين القيام به هذا الأسبوع؟",hint:"اختاري عملًا واقعيًا تستطيعين تنفيذه."},
+ {title:"اختبري معرفتك",body:"سؤال المحطة: أي التصرفات التالية يعكس المواطنة المسؤولة؟",q:"اختاري الإجابة الصحيحة:",options:["نشر الأخبار دون التحقق","المحافظة على الممتلكات العامة","إهمال تعليمات السلامة"],answer:1,hint:"المواطنة تعني المحافظة على ما ينفع الجميع."},
+ {title:"ختام الرحلة | يا مال العز",body:"وصلنا إلى ختام رحلتنا. يبقى حب الوطن عملًا يوميًا يظهر في أخلاقنا وتعاوننا وحرصنا على أن نكون أفرادًا نافعين لمجتمعنا.",q:"رسالتك الختامية للوطن:",hint:"اكتبي رسالة قصيرة تعبّرين فيها عن فخرك واعتزازك."}
+];
+let current=0;
+function enterJourney(){
+ const name=document.getElementById('visitorName').value.trim(),role=document.getElementById('visitorRole').value;
+ if(!name||!role){document.getElementById('entryError').textContent='يرجى كتابة الاسم واختيار الصفة.';return}
+ const list=JSON.parse(localStorage.getItem('yaMalAlizzVisitors')||'[]');list.push({name,role});localStorage.setItem('yaMalAlizzVisitors',JSON.stringify(list));
+ document.getElementById('entry').classList.add('hidden');document.getElementById('content').classList.remove('hidden');render();
+}
+function render(){
+ const s=stages[current];document.getElementById('stepCount').textContent=`المحطة ${['١','٢','٣','٤','٥','٦','٧','٨'][current]} من ٨`;
+ document.getElementById('bar').style.width=((current+1)/8*100)+'%';
+ let extra='';
+ if(s.options){extra='<div class="prompt">'+s.options.map((x,i)=>`<label style="font-weight:500"><input type="radio" name="answer" value="${i}" style="width:auto;margin-left:8px"> ${x}</label>`).join('')+'</div><p id="quizFeedback" aria-live="polite"></p><button class="secondary" onclick="checkAnswer()">تحققي من الإجابة</button>'}
+ else if(current===7){extra='<textarea id="finalMessage" rows="3" placeholder="اكتبي رسالتك للوطن..." style="width:100%;padding:12px;border:1px solid #d9d1c1;border-radius:12px;font:inherit"></textarea>'}
+ else {extra=`<div class="prompt"><strong>${s.q}</strong><br><span style="color:#68746b">${s.hint}</span></div>`}
+ document.getElementById('stepContent').innerHTML=`<h3>${s.title}</h3><p>${s.body}</p>${extra}`;
+ document.getElementById('prev').disabled=current===0;document.getElementById('next').textContent=current===7?'إنهاء الرحلة ✓':'التالية ←';
+}
+function checkAnswer(){const v=document.querySelector('input[name="answer"]:checked');document.getElementById('quizFeedback').textContent=!v?'اختاري إجابة أولًا.':Number(v.value)===stages[6].answer?'أحسنتِ! إجابة صحيحة.':'حاولي مرة أخرى، وفكّري فيما يحافظ على حق الجميع.'}
+function move(d){
+ if(current===7&&d===1){const msg=document.getElementById('finalMessage')?.value||'';document.getElementById('stepContent').innerHTML='<h3>شكرًا لمشاركتكِ ✦</h3><p>نعتز بمشاركتك في مبادرة يا مال العز. نسأل الله أن يديم على وطننا الأمن والعز والرخاء.</p><div class="prompt">'+(msg?msg.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c])):'دام عزك يا وطن')+'</div>';document.querySelector('.actions').classList.add('hidden');showVisitors();return}
+ current=Math.max(0,Math.min(7,current+d));render();
+}
+function showVisitors(){const list=JSON.parse(localStorage.getItem('yaMalAlizzVisitors')||'[]');document.getElementById('visitorList').style.display='block';document.getElementById('visitors').innerHTML=list.map(v=>`<li>${v.name} — ${v.role}</li>`).join('')}
+</script>
+</body>
+</html>
